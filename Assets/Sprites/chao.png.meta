@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: aff59f189c7ba11439d2f2540869c0a5
+guid: 593abfab48b4cf540b1963063b97fbc7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4668405275058845034
-    second: NES - Super Mario Bros. - Backgrounds - Background 1 (Mountains)(1)_0
+      213: 6929477487644325381
+    second: chao_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NES - Super Mario Bros. - Backgrounds - Background 1 (Mountains)(1)_0
+      name: chao_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 768
-        height: 208
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 69ace88f22e763fb0800000000000000
-      internalID: -4668405275058845034
+      spriteID: 5063b12af037a2060800000000000000
+      internalID: 6929477487644325381
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      NES - Super Mario Bros. - Backgrounds - Background 1 (Mountains)(1)_0: -4668405275058845034
+      chao_0: 6929477487644325381
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
