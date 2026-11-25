@@ -5421,6 +5421,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1092502287}
   - component: {fileID: 1092502286}
+  - component: {fileID: 1092502288}
   m_Layer: 0
   m_Name: Bandeira
   m_TagString: Untagged
@@ -5502,6 +5503,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1092502288
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1092502285}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9ef0d99e4c1252ca689a87c7f6a9a54d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1211360555
 GameObject:
   m_ObjectHideFlags: 0
@@ -7362,6 +7385,8 @@ PlayableDirector:
   m_SceneBindings:
   - key: {fileID: -7690760041018681001, guid: b921ffdc00ae3ab4c88e0f9b48f7e0fe, type: 2}
     value: {fileID: 1772743194}
+  - key: {fileID: -3322297324099369889, guid: b921ffdc00ae3ab4c88e0f9b48f7e0fe, type: 2}
+    value: {fileID: 1092502288}
   m_ExposedReferences:
     m_References:
     - 0dbe6b322015231408ca04e203b76b39: {fileID: 1772743189}
