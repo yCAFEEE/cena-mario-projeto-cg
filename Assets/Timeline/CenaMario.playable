@@ -73,7 +73,7 @@ MonoBehaviour:
     m_PreExtrapolationTime: 0
     m_DisplayName: MarioSaiCano
   - m_Version: 1
-    m_Start: 10
+    m_Start: 11.183333333333334
     m_ClipIn: 0
     m_Asset: {fileID: 5118043335934003734}
     m_Duration: 5
@@ -178,7 +178,7 @@ MonoBehaviour:
     m_Start: 6
     m_ClipIn: 0
     m_Asset: {fileID: -277688631400362093}
-    m_Duration: 4
+    m_Duration: 5.183333333333334
     m_TimeScale: 1
     m_ParentTrack: {fileID: -7690760041018681001}
     m_EaseInDuration: 0
@@ -270,7 +270,7 @@ MonoBehaviour:
     m_Start: 0
     m_ClipIn: 0
     m_Asset: {fileID: 4450086878592238859}
-    m_Duration: 15
+    m_Duration: 16.183333333333334
     m_TimeScale: 1
     m_ParentTrack: {fileID: -7665153086365438444}
     m_EaseInDuration: 0
