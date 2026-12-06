@@ -8877,6 +8877,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MarioAnimationAudio
   audioSource: {fileID: 1772743196}
   jumpClip: {fileID: 8300000, guid: d60b0a79501cad540b14314d9cb9faec, type: 3}
+  pipeClip: {fileID: 8300000, guid: 2648e4a414dc83448bae9e79675e0b6d, type: 3}
 --- !u!82 &1772743196
 AudioSource:
   m_ObjectHideFlags: 0
